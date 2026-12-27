@@ -1,0 +1,54 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(ls *)"
+    ],
+    "deny": [
+      "Read(**/.env*)",
+      "Read(**/*.pem)",
+      "Read(**/*.key)",
+      "Read(**/secrets/**)",
+      "Read(**/credentials/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.ssh/**)",
+      "Read(~/.config/op/**)",
+      "Read(~/.zsh_history)",
+      "Read(**/config/database.yml)",
+      "Edit(**/.env*)",
+      "Edit(**/*.pem)",
+      "Edit(**/*.key)",
+      "Edit(**/secrets/**)",
+      "Edit(**/credentials/**)",
+      "Edit(~/.aws/**)",
+      "Edit(~/.ssh/**)",
+      "Edit(**/config/database.yml)",
+      "Bash(op *)",
+      "Bash(git push *)",
+      "Bash(curl *)",
+      "Bash(ssh *)"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "allowUnsandboxedCommands": false,
+    "filesystem": {
+      "denyRead": [
+        "~/.ssh",
+        "~/.aws",
+        "~/.config/op",
+        "~/.zsh_history",
+        "**/.env*",
+        "**/*.pem",
+        "**/*.key"
+      ]
+    },
+    "network": {
+      "strictAllowlist": true,
+      "allowedDomains": [""]
+    }
+  },
+  "effortLevel": "medium"
+}
