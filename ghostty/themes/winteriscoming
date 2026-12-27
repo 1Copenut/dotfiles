@@ -1,0 +1,42 @@
+# Base
+background = #14191f
+foreground = #399cd5
+bold-color = #1e4862
+
+# Cursor
+cursor-color = #c3d2fe
+cursor-text = #000000
+
+# Selection
+selection-background = #172941
+selection-foreground = #559eb4
+
+# Normal
+palette = 0=#000000
+palette = 1=#654ad2
+palette = 2=#8bbe5f
+palette = 3=#db836b
+palette = 4=#2f6776
+palette = 5=#9f7296
+palette = 6=#5fb9d0
+palette = 7=#c0c0c0
+
+# Bright
+palette = 8=#767676
+palette = 9=#ffffff
+palette = 10=#ffffff
+palette = 11=#ffffff
+palette = 12=#ffffff
+palette = 13=#ffffff
+palette = 14=#ffffff
+palette = 15=#ffffff
+
+# Background
+background-opacity = 0.95
+
+# Fonts
+font-family = "Fira Code"
+font-size = 14
+
+# Typography
+adjust-cell-height = 4
